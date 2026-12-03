@@ -1,6 +1,6 @@
 package main
 
-import "github.com/AdyanMidzic08/portKiller/cmd"
+import "portKiller/cmd"
 
 func main() {
 	cmd.Execute()

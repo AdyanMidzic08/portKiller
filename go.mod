@@ -1,3 +1,3 @@
-module github.com/AdyanMidzic08/portKiller
+module portKiller
 
 go 1.27.4
