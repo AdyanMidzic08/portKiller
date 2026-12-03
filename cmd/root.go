@@ -12,7 +12,10 @@ import (
 )
 
 func Execute() {
-	help()
+	if(len(os.Args) < 2) {
+		help()
+		os.Exit(1)
+	}
 
 	fmt.Println(ui.YELLOW + "Port Killer is running..." + ui.RESET)
 	name := "Port Killer"
