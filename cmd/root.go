@@ -12,6 +12,8 @@ import (
 )
 
 func Execute() {
+	help()
+
 	fmt.Println(ui.YELLOW + "Port Killer is running..." + ui.RESET)
 	name := "Port Killer"
 
@@ -49,4 +51,19 @@ func killPort(portNumber int, name string) bool {
 	}
 
 	return true
+}
+
+func help() {
+	if len(os.Args) > 1 && os.Args[1] == "--help" {
+		fmt.Println(ui.YELLOW + "portKiller - Kill processes running on a port" + ui.RESET)
+		fmt.Println()
+		fmt.Println("Usage:")
+		fmt.Println("  portKiller <port>")
+		fmt.Println("  portKiller <port1> <port2> ...")
+		fmt.Println()
+		fmt.Println("Examples:")
+		fmt.Println("  portKiller 8000")
+		fmt.Println("  portKiller 8000 3000 5000")
+		os.Exit(0)
+	}
 }
